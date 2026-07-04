@@ -1,0 +1,54 @@
+{
+  "business_weekend_days": ["Cuma", "Cumartesi", "Pazar"],
+  "default_break_rules": [
+    {"min_minutes": 0, "mola_minutes": 0},
+    {"min_minutes": 360, "mola_minutes": 60}
+  ],
+  "fairness": {
+    "max_consecutive_days_default": 6,
+    "monthly_hours_warning": 230,
+    "hour_fairness_tolerance": 20,
+    "weekend_fairness_tolerance": 2
+  },
+  "sections": {
+    "DANISMA": {
+      "name": "Danışma",
+      "working_hours": {
+        "default": {"start": "10:00", "end": "21:00"}
+      },
+      "capacity": [
+        {"start": "10:00", "end": "21:00", "min": 1, "max": 1}
+      ]
+    },
+    "JUPITER": {
+      "name": "Jupiter",
+      "working_hours": {
+        "default": {"start": "10:00", "end": "21:00"}
+      },
+      "capacity": [
+        {"start": "10:00", "end": "14:00", "min": 1, "max": 1},
+        {"start": "14:00", "end": "21:00", "min": 2, "max": 3}
+      ]
+    },
+    "CINEMA_GISE": {
+      "name": "Cinema Gişe",
+      "working_hours": {
+        "weekday": {"start": "14:00", "end": "00:00"},
+        "weekend": {"start": "12:30", "end": "22:00"}
+      },
+      "capacity": [
+        {"start": "FULL", "end": "FULL", "min": 1, "max": 1}
+      ]
+    },
+    "CINEMA_BUFE": {
+      "name": "Cinema Büfe",
+      "working_hours": {
+        "weekday": {"start": "14:00", "end": "00:00"},
+        "weekend": {"start": "12:30", "end": "00:00"}
+      },
+      "capacity": [
+        {"start": "FULL", "end": "FULL", "min": 1, "max": 1}
+      ]
+    }
+  }
+}
